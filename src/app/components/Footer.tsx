@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Linkedin, MessageCircle, Mail, Phone, MapPin } from 'lucide-react';
+import logo from '../../assets/logo.png';
 
 const IRI = 'linear-gradient(135deg, #FF0080, #A855F7, #3B82F6, #06B6D4, #10B981, #FBBF24, #FF0080)';
 
@@ -11,14 +12,18 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: '1rem' }}>
-              <div style={{ width: 34, height: 34, borderRadius: 9, background: IRI, backgroundSize: '300%', animation: 'iri-shift 5s ease infinite', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 14px rgba(168,85,247,0.25)' }}>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                  <path d="M12 2L4 7v5c0 4.4 3.4 8.5 8 9.5 4.6-1 8-5.1 8-9.5V7L12 2z" fill="white" fillOpacity="0.9" />
-                  <path d="M9 12l2 2 4-4" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </div>
+              <img
+                src={logo}
+                alt="CyberDuck"
+                style={{
+                  width: 50,
+                  height: 50,
+                  objectFit: 'contain',
+                  display: 'block',
+                }}
+              />
               <span style={{ fontFamily: 'Rajdhani, sans-serif', fontSize: '1.1rem', fontWeight: 700, letterSpacing: '0.08em', color: '#111118' }}>
-                CYBER<span style={{ background: IRI, backgroundSize: '300%', animation: 'iri-shift 5s ease infinite', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>DUCK</span>
+                CYBERDUCK<span style={{ background: IRI, backgroundSize: '300%', animation: 'iri-shift 5s ease infinite', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>LAB</span>
               </span>
             </div>
             <p style={{ color: '#9CA3AF', fontSize: '0.85rem', lineHeight: 1.7, marginBottom: '1.5rem' }}>

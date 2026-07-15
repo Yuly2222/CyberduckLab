@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import logo from '../../assets/logo.png';
 
 const IRI = 'linear-gradient(135deg, #FF0080, #A855F7, #3B82F6, #06B6D4, #10B981, #FBBF24, #FF0080)';
 
@@ -50,25 +51,22 @@ export function Header() {
       }}>
         {/* Logo */}
         <a href="#" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
-          <div style={{
-            width: 36, height: 36, borderRadius: 10,
-            background: IRI, backgroundSize: '300% 300%',
-            animation: 'iri-shift 5s ease infinite',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            boxShadow: '0 2px 16px rgba(168,85,247,0.35)',
-          }}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path d="M12 2L4 7v5c0 4.4 3.4 8.5 8 9.5 4.6-1 8-5.1 8-9.5V7L12 2z" fill="white" fillOpacity="0.9" />
-              <path d="M9 12l2 2 4-4" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </div>
+          <img
+            src={logo}
+            alt="CyberDuck"
+            style={{
+              width: 90,
+              height: 50,
+              objectFit: 'contain'
+            }}
+          />
           <span style={{ fontFamily: 'Rajdhani, sans-serif', fontSize: '1.2rem', fontWeight: 700, letterSpacing: '0.08em', color: '#111118' }}>
-            CYBER
+            CYBERDUCK
             <span style={{
               background: IRI, backgroundSize: '300% 300%',
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
               backgroundClip: 'text', animation: 'iri-shift 5s ease infinite',
-            }}>DUCK</span>
+            }}>LAB</span>
           </span>
         </a>
 

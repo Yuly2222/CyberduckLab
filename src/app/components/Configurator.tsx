@@ -8,12 +8,12 @@ const IRI = 'linear-gradient(135deg, #FF0080, #A855F7, #3B82F6, #06B6D4, #10B981
 interface Props { config: ConfigState; onUpdate: (updates: Partial<ConfigState>) => void; }
 
 const PRODUCTS = [
-  { id: 'pines',         icon: '📌', name: 'Pines Personalizados',   desc: 'Botones y brooches' },
-  { id: 'llaveros2d',    icon: '🔑', name: 'Llaveros 2D',            desc: 'Planos e impresos' },
-  { id: 'llaveros3d',    icon: '🗝️', name: 'Llaveros 3D',            desc: 'Con volumen y detalle' },
-  { id: 'figuras',       icon: '🗿', name: 'Figuras Decorativas',     desc: 'Esculturas y displays' },
-  { id: 'merchandising', icon: '🎁', name: 'Merchandising',           desc: 'Para tu marca' },
-  { id: 'otros',         icon: '🖨️', name: 'Otros Impresos 3D',      desc: 'Proyectos especiales' },
+  { id: 'pines',         icon: '', name: 'Pines Personalizados',   desc: 'Botones y brooches' },
+  { id: 'llaveros2d',    icon: '', name: 'Llaveros 2D',            desc: 'Planos e impresos' },
+  { id: 'llaveros3d',    icon: '', name: 'Llaveros 3D',            desc: 'Con volumen y detalle' },
+  { id: 'figuras',       icon: '', name: 'Figuras Decorativas',     desc: 'Esculturas y displays' },
+  { id: 'merchandising', icon: '', name: 'Merchandising',           desc: 'Para tu marca' },
+  { id: 'otros',         icon: '', name: 'Otros Impresos 3D',      desc: 'Proyectos especiales' },
 ];
 
 const SHAPES = [
